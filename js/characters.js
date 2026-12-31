@@ -1,4 +1,4 @@
-// 9 friends wearing matching Maliqa-style SMA Negeri 17 Makassar purple plaid uniforms,
+// 9 friends wearing matching purple plaid uniforms,
 // with each friend's real portrait photo clipped neatly via top-level #faceOvalClip.
 // Everyone wears a hijab except Mal.
 
@@ -65,7 +65,7 @@ function drawBottom(isHijab, skin) {
   `;
 }
 
-// Signature Maliqa uniform: uses top-level #maliqaPlaid pattern + black collar + black placket + SMA 17 emblem!
+// Signature uniform: uses top-level #maliqaPlaid pattern + black collar + black placket.
 function drawUniformShirt() {
   return `
     <path d="M-21 -92 Q0 -96 21 -92 L24 -49 Q0 -45 -24 -49 Z" fill="url(#maliqaPlaid)" stroke="#524a63" stroke-width="1.2" />

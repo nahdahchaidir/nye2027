@@ -1,4 +1,4 @@
-// 9 friends for New Year's Eve 2027 at SMA Negeri 17 Makassar & Kost Rinny.
+// 9 friends for New Year's Eve 2027.
 // Real original artist 30-second chorus/hook previews play natively via HTML5 Audio
 // (zero YouTube iframe, zero embed blocks, zero visible player UI).
 
